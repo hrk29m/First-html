@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+    <!-- Monserrat font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Internal styling */
+        h1{
+            padding:20px;
+            border:2px solid yellowgreen;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <!-- Inline style -->
+        <h1 style="color: #26CCC2;background-color:#002455" >Welcome to Saintgits-HTML Session </h1>
+        
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact Me</a></li>
+        </ul>
+    </nav>
+    <main> 
+        
+        <h2 class="sub-text">Important HTML Tags</h2>
+        <article>
+            <section>
+               <p id="main-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat sit consectetur dicta sequi nam laborum labore voluptatum nemo error ex amet nihil pariatur, numquam nisi nesciunt officia non rem dolorem!
+               </p>
+
+               <!--Unordered List  -->
+               <ul>
+                <li>header</li>
+                <li>footer</li>
+                <li>nav</li>
+               </ul>
+              
+              
+               <ol>
+                <li>aside</li>
+                <li>section</li>
+                <li>figure</li>
+               </ol>
+            </section>
+            <figure>
+                <img src="https://hips.hearstapps.com/hmg-prod/images/close-up-of-beautiful-pink-chrysanthemums-ready-for-royalty-free-image-1728001827.jpg?crop=0.665xw:1.00xh;0.150xw,0" alt="" width="500">
+                <figcaption>Beautiful flower</figcaption>
+            </figure>
+
+            <figure></figure>
+                <img src="image/flower.jpg" alt="" width="500">
+                <figcaption>Beautiful flower</figcaption>
+            </figure>
+        </article>
+
+        <article>
+            <h2 class="sub-text">Useful Links</h2>
+            <section>
+                <ul>
+                    <li><a href="https://www.google.com/" target="_blank">Google Home Page</a></li>
+                    <li><a href="https://www.amazon.in/" target="_blank">Amazon webpage</a></li>
+                    <li><a href="https://www.google.com/" target="_blank"><img src="image/flower1.jpg" alt="" width="500"></a></li>
+                </ul>
+            </section>
+        </article>
+
+        <article>
+            <form>
+                <h3>Registration Form</h3>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email"id="email" required>
+                </div>
+                  <br>
+                
+
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password"id="password" required>
+                </div>
+                  <br>
+                  <div>
+                    <label for="phn no">Phone number:</label>
+                    <input type="number"id="phn no" required>
+                </div>
+                  <br>
+                  <label for="Department">Select your Department:</label>
+                  <select name="Deparments" id="Department">
+                     <option value="CS">CS</option>
+                     <option value="RB">RB</option>
+                     <option value="ER">ER</option>
+                  </select>
+                  <br>
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <p>
+                        <input type="radio" id="Male" name="Gender" value="M">
+                        <label for="Male">M</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="Female" name="Gender" value="F">
+                        <label for="Female">F</label>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+
+
+            </form>
+        </article>
+
+    </main>
+    
+</body>
+</html>
